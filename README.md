@@ -21,7 +21,7 @@ Para alimentar a base de conhecimento do NotebookLM, selecionei as seguintes fon
 1.  **[JWT.io Introduction](https://jwt.io/introduction/):** Entendimento da estrutura técnica (Header, Payload e Signature).
 2.  **[Spring Security Reference](https://docs.spring.io/spring-security/reference/index.html):** Documentação oficial sobre filtros e segurança baseada em tokens.
 3.  **[Best Practices for JWT Authentication](https://auth0.com/blog/best-practices-for-jwt-authentication-providers/):** Guia sobre expiração de tokens e armazenamento seguro.
-4.  **Projeto Fórum Hub:** Documentação de implementação prática para análise de fluxo real.
+4.  **[Projeto Fórum Hub](https://github.com/Ronaldo-Vilela/forum-hub-alura):** Documentação de implementação prática para análise de fluxo real.
 
 ---
 
